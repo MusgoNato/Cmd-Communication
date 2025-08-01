@@ -2,17 +2,20 @@
 
 Sistema de chat simples em terminal, utilizando **sockets em PHP**. Você pode **criar um servidor** ou **entrar como cliente**, e conversar em tempo real com múltiplas pessoas.
 
+## Demo 🕹️
+![Demonstração do chat](/video/demo.gif)
+
+
 
 ## Estrutura do projeto
 ```
 cmd-communication/
 ├── app/
-│   └── ContructApp.php    
+│   └── ConstructApp.php    
 ├── .gitignore             
 ├── app.php 
 └── README.md  
 ```
-
 
 
 ## 📦 Requisitos

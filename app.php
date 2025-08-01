@@ -1,6 +1,6 @@
 <?php
 
-use app\ContructApp;
+use app\ConstructApp;
 
 require 'vendor/autoload.php';
 
@@ -9,7 +9,7 @@ require 'vendor/autoload.php';
 */
 
 // Desenha menu
-$interface = new ContructApp();
+$interface = new ConstructApp();
 $saida = $interface->desenhaInterface();
 
 // Imprime saida do programa

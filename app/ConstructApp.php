@@ -11,7 +11,7 @@ define("ESPERA", 1);
 /**
  * Summary of UI
  */
-class ContructApp
+class ConstructApp
 {
     private array $opcoes = ['Entrar', 'Criar conexao', 'Sair'];
     private int $selecionado = 0;
